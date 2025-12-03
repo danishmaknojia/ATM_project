@@ -1,0 +1,15 @@
+# Data files 
+atm_data/
+*.parquet
+*.csv
+*.xlsx
+*.xls
+
+
+# env and venv
+env/
+venv/
+ENV/
+.venv
+
+
